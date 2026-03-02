@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width,initial-scale=1" />
+	<title>3D Education Tool - Home</title>
+	<link rel="stylesheet" href="css/style.css">
+	<meta name="description" content="3D Animation-Based Educational Tool for Primary Schools">
+</head>
+<body>
+	<main>
+		<header>
+			<div style="display:flex;align-items:center;gap:12px">
+				<!-- simple inline logo -->
+				<svg width="44" height="44" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+					<defs>
+						<linearGradient id="g1" x1="0" x2="1">
+							<stop offset="0" stop-color="#4f46e5" />
+							<stop offset="1" stop-color="#06b6d4" />
+						</linearGradient>
+					</defs>
+					<rect x="10" y="10" width="80" height="80" rx="18" fill="url(#g1)"></rect>
+					<circle cx="50" cy="42" r="18" fill="rgba(255,255,255,0.9)" opacity="0.06"></circle>
+				</svg>
+				<div>
+					<h1>3D Education Tool</h1>
+					<div class="muted" style="font-size:0.95rem">Interactive 3D lessons for Primary School pupils — explore, interact and learn.</div>
+				</div>
+			</div>
+			<div>
+				<a class="button" href="math.html">Start Learning</a>
+			</div>
+		</header>
+
+		<section class="hero card" style="display:flex;gap:18px;align-items:center;padding:22px;margin-top:18px">
+			<div style="flex:1">
+				<h2 style="margin:0 0 8px 0">Bring Lessons to Life with 3D</h2>
+				<p class="muted">Animated 3D models, interactive controls and short quizzes help pupils visualise abstract concepts and remember them longer.</p>
+				<div style="margin-top:12px;display:flex;gap:10px">
+					<a class="button" href="math.html">Mathematics</a>
+					<a class="button" href="science.html">Science</a>
+					<a class="button" href="health.html">Health</a>
+				</div>
+			</div>
+			<div style="width:260px;text-align:right">
+				<!-- playful animated SVG illustration -->
+				<svg id="heroSvg" viewBox="0 0 120 120" width="180" height="180" aria-hidden="true">
+					<circle cx="60" cy="60" r="40" fill="#fff" opacity="0.04"></circle>
+					<g id="heroOrbs">
+						<circle cx="60" cy="28" r="8" fill="#4f46e5" />
+						<circle cx="90" cy="60" r="6" fill="#06b6d4" />
+						<circle cx="60" cy="92" r="5" fill="#f59e0b" />
+					</g>
+				</svg>
+			</div>
+		</section>
+
+		<section class="cards" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:18px">
+			<a class="card" href="math.html">
+				<h2>Mathematics</h2>
+				<p class="muted">Explore 3D shapes, faces, edges and vertices. Interactive labels and a short quiz included.</p>
+			</a>
+			<a class="card" href="science.html">
+				<h2>Basic Science</h2>
+				<p class="muted">Solar System animations and the Water Cycle. Hands-on orbit and cycle demos.</p>
+			</a>
+			<a class="card" href="health.html">
+				<h2>Health Education</h2>
+				<p class="muted">Clickable body parts and short facts to teach anatomy and healthy habits.</p>
+			</a>
+		</section>
+	</main>
+	<script type="module" src="js/ui.js"></script>
+	<script src="js/main.js"></script>
+</body>
+</html>

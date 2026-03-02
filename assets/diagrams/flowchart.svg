@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2500" height="1600" viewBox="0 0 2500 1600">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="10" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555" />
+    </marker>
+    <style>
+      .box { fill:#fff; stroke:#2b2b2b; stroke-width:2; rx:10; }
+      .title { font: bold 26px Arial; fill:#111 }
+      .label { font: 18px Arial; fill:#222 }
+      .sub { font: 16px Arial; fill:#444 }
+      .module { fill:#f6f8fa; stroke:#bfc8d1; }
+      .small { font:14px Arial; fill:#444 }
+    </style>
+  </defs>
+
+  <!-- Landing -->
+  <g transform="translate(120,60)">
+    <rect class="box" width="420" height="80" rx="12"/>
+    <text x="210" y="48" class="title" text-anchor="middle">Landing Page — index.html</text>
+  </g>
+
+  <!-- Subject cards -->
+  <g transform="translate(120,180)">
+    <rect class="box" width="300" height="70" rx="10"/>
+    <text x="150" y="44" class="label" text-anchor="middle">Subject Cards</text>
+  </g>
+
+  <!-- Subject modules -->
+  <g transform="translate(520,180)">
+    <g transform="translate(0,0)">
+      <rect class="box" width="360" height="70" rx="10"/>
+      <text x="180" y="44" class="label" text-anchor="middle">Math — math.html</text>
+    </g>
+    <g transform="translate(0,110)">
+      <rect class="box" width="360" height="70" rx="10"/>
+      <text x="180" y="44" class="label" text-anchor="middle">Science — science.html</text>
+    </g>
+    <g transform="translate(0,220)">
+      <rect class="box" width="360" height="70" rx="10"/>
+      <text x="180" y="44" class="label" text-anchor="middle">Health — health.html</text>
+    </g>
+  </g>
+
+  <!-- connect landing -> cards -> modules -->
+  <line x1="420" y1="100" x2="300" y2="215" stroke="#555" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="420" y1="250" x2="520" y2="215" stroke="#555" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Math module details -->
+  <g transform="translate(940,40)">
+    <rect class="module" x="0" y="0" width="1180" height="320" rx="12"/>
+    <text class="title" x="18" y="36">Math Module</text>
+    <text class="sub" x="20" y="74">3D Viewer (Three.js)</text>
+    <text class="small" x="20" y="102">OrbitControls • Keyboard • Tooltips • Lessons</text>
+    <rect class="box" x="20" y="120" width="260" height="60" rx="8"/>
+    <text x="150" y="158" class="label" text-anchor="middle">Start Quiz</text>
+  </g>
+
+  <!-- Science module details -->
+  <g transform="translate(940,380)">
+    <rect class="module" x="0" y="0" width="1180" height="260" rx="12"/>
+    <text class="title" x="18" y="36">Science Module</text>
+    <text class="sub" x="20" y="74">Solar System • Water Cycle</text>
+    <text class="small" x="20" y="102">Animations • Tooltips • Modes</text>
+    <rect class="box" x="20" y="120" width="260" height="60" rx="8"/>
+    <text x="150" y="158" class="label" text-anchor="middle">Start Quiz</text>
+  </g>
+
+  <!-- Health module details -->
+  <g transform="translate(940,700)">
+    <rect class="module" x="0" y="0" width="1180" height="220" rx="12"/>
+    <text class="title" x="18" y="36">Health Module</text>
+    <text class="sub" x="20" y="74">3D Body Parts Viewer</text>
+    <text class="small" x="20" y="102">Click-to-highlight • Explanations</text>
+    <rect class="box" x="20" y="120" width="260" height="60" rx="8"/>
+    <text x="150" y="158" class="label" text-anchor="middle">Start Quiz</text>
+  </g>
+
+  <!-- Quiz flow -->
+  <g transform="translate(120,480)">
+    <rect class="box" width="420" height="70" rx="10"/>
+    <text x="210" y="44" class="label" text-anchor="middle">Quiz Page — quiz.html?subject=...</text>
+  </g>
+
+  <line x1="940" y1="190" x2="540" y2="215" stroke="#555" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="940" y1="420" x2="540" y2="295" stroke="#555" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="940" y1="760" x2="540" y2="385" stroke="#555" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Results & testing -->
+  <g transform="translate(120,580)">
+    <rect class="box" width="420" height="70" rx="10"/>
+    <text x="210" y="44" class="label" text-anchor="middle">Results & Review</text>
+  </g>
+
+  <g transform="translate(120,700)">
+    <rect class="box" width="420" height="70" rx="10"/>
+    <text x="210" y="44" class="label" text-anchor="middle">Testing & Accessibility Audit</text>
+  </g>
+
+  <g transform="translate(620,980)">
+    <rect class="box" width="420" height="70" rx="10"/>
+    <text x="210" y="44" class="label" text-anchor="middle">Fixes & Iteration</text>
+  </g>
+
+  <!-- arrows between quiz -> results -> testing -> fixes -->
+  <line x1="330" y1="535" x2="330" y2="485" stroke="#555" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="330" y1="655" x2="330" y2="605" stroke="#555" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="490" y1="740" x2="730" y2="1010" stroke="#555" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="1040" y1="1140" x2="520" y2="790" stroke="#555" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- footer note -->
+  <text x="120" y="1500" class="small">Generated diagram: 3D-Education-Tool — flowchart</text>
+
+</svg>

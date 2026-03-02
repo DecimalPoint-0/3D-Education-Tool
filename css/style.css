@@ -1,0 +1,73 @@
+/* Modern, responsive styles for 3D Education Tool */
+:root{
+	--bg:#0f1724;
+	--card:#0b1220;
+	--muted:#98a2b3;
+	--accent:#4f46e5;
+	--accent-2:#06b6d4;
+	--glass: rgba(255,255,255,0.04);
+	--text:#e6eef8;
+}
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;background:linear-gradient(180deg,var(--bg),#071022);color:var(--text);-webkit-font-smoothing:antialiased}
+html{font-family:Inter,system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial}
+main,header,section{max-width:1100px;margin:18px auto;padding:0 18px}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+header h1{font-size:1.5rem;margin:0;font-weight:600}
+nav ul{list-style:none;padding:0;margin:8px 0;display:flex;gap:12px}
+nav a{color:var(--text);text-decoration:none;padding:8px 12px;border-radius:8px;background:transparent;transition:all .18s}
+nav a:hover{background:var(--glass);transform:translateY(-2px)}
+
+.viewer{display:grid;grid-template-columns:1fr 360px;gap:20px;align-items:start}
+.viewer .controls{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.viewer button{background:linear-gradient(180deg,var(--accent),#3b34c9);border:none;color:white;padding:10px 14px;border-radius:10px;cursor:pointer;box-shadow:0 10px 30px rgba(79,70,229,0.14);transition:transform .12s,box-shadow .12s}
+.viewer button.secondary{background:transparent;color:var(--text);border:1px solid rgba(255,255,255,0.06)}
+.viewer button:active{transform:translateY(1px)}
+
+.button{display:inline-block;padding:8px 12px;border-radius:8px;text-decoration:none;color:var(--text);border:1px solid rgba(255,255,255,0.04);background:transparent}
+.button.secondary{background:transparent;border:1px solid rgba(255,255,255,0.06)}
+
+#canvas3d{background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(0,0,0,0.06));border-radius:14px;overflow:hidden;border:1px solid rgba(255,255,255,0.04);box-shadow:0 12px 40px rgba(2,6,23,0.6)}
+#explain{background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(0,0,0,0.04));padding:14px;border-radius:12px;border:1px solid rgba(255,255,255,0.02);color:var(--muted);line-height:1.5}
+
+/* Lesson panel */
+.lesson{display:flex;flex-direction:column;gap:8px;padding:12px;border-radius:12px;background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(0,0,0,0.03));border:1px solid rgba(255,255,255,0.02)}
+.lesson h3{margin:0;font-size:1rem}
+.steps{display:flex;flex-direction:column;gap:8px;max-height:220px;overflow:auto;padding-right:6px}
+.step{padding:8px;border-radius:8px;background:rgba(255,255,255,0.01);border:1px solid rgba(255,255,255,0.02);transition:transform .12s,background .12s}
+.step.active{background:linear-gradient(90deg,rgba(79,70,229,0.12),rgba(6,182,212,0.06));transform:translateY(-2px)}
+.lesson .nav{display:flex;gap:8px;justify-content:space-between;margin-top:6px}
+.lesson .nav button{padding:8px 10px;border-radius:8px}
+
+/* tooltip inside canvas container */
+#canvas3d{position:relative}
+.tooltip{position:absolute;pointer-events:none;transform:translateY(-8px);background:rgba(2,6,23,0.9);color:var(--text);padding:6px 10px;border-radius:8px;font-size:0.9rem;border:1px solid rgba(255,255,255,0.04);box-shadow:0 6px 18px rgba(2,6,23,0.6);opacity:0;transition:opacity .12s,transform .12s}
+.tooltip[aria-hidden="false"]{opacity:1}
+
+/* keyboard focus */
+#canvas3d:focus{outline:2px solid rgba(99,102,241,0.18);box-shadow:0 6px 18px rgba(79,70,229,0.12);border-radius:12px}
+#canvas3d:focus-visible{outline:3px solid rgba(99,102,241,0.28)}
+
+
+/* Responsive layout */
+@media (max-width:900px){
+	.viewer{grid-template-columns:1fr;}
+	main,header,section{padding:12px}
+}
+
+/* Home page styles */
+main h1{font-size:2rem;margin:10px 0}
+main nav ul{flex-direction:column}
+main nav li{margin:6px 0}
+main nav a{display:inline-block}
+
+/* small utility */
+.muted{color:var(--muted)}
+
+/* cards for modules */
+.card{background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01));padding:14px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+
+/* footer */
+footer{max-width:1100px;margin:24px auto;color:var(--muted);font-size:0.9rem;text-align:center}
+

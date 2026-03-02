@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Health Education - 3D Education Tool</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Health Education — Parts of the Body</h1>
+    <a href="index.html">Home</a>
+  </header>
+
+  <section class="viewer">
+    <div id="canvas3d" style="width:100%;height:480px;position:relative;" tabindex="0" role="application" aria-label="3D body viewer"></div>
+    <div id="tooltip" class="tooltip" role="tooltip" aria-hidden="true"></div>
+    <div class="controls">
+      <a class="button secondary" href="quiz.html?subject=health" role="button" aria-label="Start health quiz">Start Quiz</a>
+    </div>
+
+    <div class="lesson" id="lesson" role="region" aria-label="Health lesson steps">
+      <h3>Lesson: Body Parts</h3>
+      <div class="steps" id="lessonSteps">
+        <div class="step">Step 1 — Introduction: Our body has parts that help us move, think and stay healthy.</div>
+        <div class="step">Step 2 — Head: contains the brain and senses like eyes, ears, mouth and nose.</div>
+        <div class="step">Step 3 — Torso: protects heart and lungs, important for breathing and circulation.</div>
+        <div class="step">Step 4 — Digestive: stomach helps break down food for energy.</div>
+        <div class="step">Step 5 — Practice: click parts to learn short facts and highlight them.</div>
+      </div>
+      <div class="nav">
+        <button id="prevStep" class="secondary">Previous</button>
+        <button id="nextStep">Next</button>
+      </div>
+    </div>
+
+    <aside id="explain" role="status" aria-live="polite" tabindex="0">Click a body part to learn more.</aside>
+  </section>
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.152.2/build/three.module.js"
+    }
+  }
+  </script>
+  <script type="module" src="js/health.js"></script>
+</body>
+</html>

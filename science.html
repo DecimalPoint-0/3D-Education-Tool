@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Basic Science - 3D Education Tool</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Basic Science — Solar System & Water Cycle</h1>
+    <a href="index.html">Home</a>
+  </header>
+
+  <section class="viewer">
+    <div id="canvas3d" style="width:100%;height:520px;position:relative;" tabindex="0" role="application" aria-label="3D science viewer"></div>
+    <div id="tooltip" class="tooltip" role="tooltip" aria-hidden="true"></div>
+    <div class="controls">
+      <button id="btnSolar">Solar System</button>
+      <button id="btnWater">Water Cycle</button>
+      <a class="button secondary" href="quiz.html?subject=science" role="button" aria-label="Start science quiz">Start Quiz</a>
+    </div>
+
+    <div class="lesson" id="lesson" role="region" aria-label="Science lesson steps">
+      <h3>Lesson: Solar System & Water Cycle</h3>
+      <div class="steps" id="lessonSteps">
+        <div class="step">Step 1 — Solar System: The Sun is a star and planets orbit it.</div>
+        <div class="step">Step 2 — Planet facts: Some planets are rocky, others are gas giants.</div>
+        <div class="step">Step 3 — Water Cycle: Evaporation, condensation, precipitation and collection.</div>
+        <div class="step">Step 4 — Observe: Toggle demos and watch orbit or raindrop animations.</div>
+        <div class="step">Step 5 — Try: Click planets to see short facts, and use keyboard for navigation.</div>
+      </div>
+      <div class="nav">
+        <button id="prevStep" class="secondary">Previous</button>
+        <button id="nextStep">Next</button>
+      </div>
+    </div>
+
+    <aside id="explain" role="status" aria-live="polite" tabindex="0">Choose Solar System or Water Cycle.</aside>
+  </section>
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.152.2/build/three.module.js"
+    }
+  }
+  </script>
+  <script type="module" src="js/science.js"></script>
+</body>
+</html>
